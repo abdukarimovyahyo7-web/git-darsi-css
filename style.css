@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+}
+nav{
+    background-color: #ff0000;
+    color: #8400a586;
+    padding: 10px;
+}
